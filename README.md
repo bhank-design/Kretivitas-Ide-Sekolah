@@ -1,1 +1,0 @@
-# Kretivitas-Ide-Sekolah
